@@ -94,5 +94,10 @@ This application follows privacy-first principles:
 - Images are not stored after analysis
 - No user tracking or analytics
 
+## Application Preview
+
+<img src="Image/app_preview.jpeg" width="700"/>
+
+<img src="Image/result_preview.jpeg" width="700"/>
 
    
